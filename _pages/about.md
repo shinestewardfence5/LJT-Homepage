@@ -9,7 +9,7 @@ redirect_from:
 
 ## About Me
 
-I am Junteng Liu, a first-year PhD candidate in the [HKUST NLP Group](https://github.com/) at the [Hong Kong University of Science and Technology](https://hkust.edu.hk), where I am supervised by [Professor Junxian He](https://github.com/). I graduated from [Shanghai Jiao Tong University (SJTU)](https://www.sjtu.edu.cn/) in June 2024 with a B.Eng. degree. Professor Junxian He also previously advised me during my undergraduate studies at SJTU.
+I am Junteng Liu, a first-year PhD candidate at the HKUST NLP Group at the Hong Kong University of Science and Technology, where I am supervised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024 with a B.Eng. degree. Professor Junxian He also previously advised me during my undergraduate studies at SJTU.
 
 My research focuses on natural language processing and machine learning. My research interests include:
 
@@ -27,10 +27,10 @@ My research focuses on natural language processing and machine learning. My rese
 
 ## Research Experience
 
-* **Research Intern**, [MINIMAX](https://www.minimaxi.com/), February 2025 – Present
-* **Research Intern**, [Tencent WXG](https://www.tencent.com/), June 2024 – September 2024
+* **Research Intern**, MINIMAX, February 2025 – Present
+* **Research Intern**, Tencent WXG, June 2024 – September 2024
   * Advisor: Zifei Shan
-* **Research Intern**, [Shanghai AI Lab](https://www.shlab.org.cn/), June 2023 – December 2023
+* **Research Intern**, Shanghai AI Lab, June 2023 – December 2023
   * Advisor: Prof. Yu Cheng
 
 ## Research Areas and Skills
@@ -66,4 +66,4 @@ A complete list is also available on the [Publications]({{ base_path }}/publicat
 * **Email:** [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 * **GitHub:** [Vicent0205](https://github.com/Vicent0205)
 * **Google Scholar:** [Junteng Liu](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
-* **X (Twitter):** [@junteng88716710](https://x.com/junteng88716710)
+* **X (Twitter):** @junteng88716710
